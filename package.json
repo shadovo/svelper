@@ -40,7 +40,7 @@
 		"prettier-plugin-svelte": "^4.2.0",
 		"prism-svelte": "^0.5.0",
 		"prismjs": "^1.30.0",
-		"ress": "^5.0.2",
+		"ress": "^6.0.0",
 		"sass": "^1.109.0",
 		"svelte": "^5.63.0",
 		"svelte-check": "^4.8.2",
