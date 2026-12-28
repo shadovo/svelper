@@ -24,8 +24,8 @@
 		>
 			Play animation
 		</button>
-		<SyntaxHighlighting language="css"
-			>{`@keyframes attention-shake {
+		<SyntaxHighlighting language="css">
+			{`@keyframes attention-shake {
 	0% {
 		transform: rotate(0deg) scale(1);
 	}
@@ -54,8 +54,8 @@
 
 .attentionShake {
 	animation: attention-shake 1s 1 ease-in-out;
-}`}</SyntaxHighlighting
-		>
+}`}
+		</SyntaxHighlighting>
 	</section>
 </Article>
 

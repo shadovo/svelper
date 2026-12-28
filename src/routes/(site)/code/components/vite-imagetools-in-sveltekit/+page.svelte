@@ -23,8 +23,10 @@
 			Fortunately, there is a library called <a
 				href="https://github.com/JonasKruckenberg/imagetools/tree/main/packages/vite"
 				rel="noopener noreferrer"
-				target="_blank">vite-imagetools</a
+				target="_blank"
 			>
+				vite-imagetools
+			</a>
 			that can help you optimize your images and make them load faster. In this tutorial, we'll show you
 			how to use
 			<code>vite-imagetools</code> in a SvelteKit project to improve your website's performance.
@@ -37,8 +39,8 @@
 			this by running the following command in your project's root directory:
 		</p>
 		<SyntaxHighlighting language="bash">
-			{`$ npm install vite-imagetools --save-dev`}</SyntaxHighlighting
-		>
+			{`$ npm install vite-imagetools --save-dev`}
+		</SyntaxHighlighting>
 		<p>
 			This will install <code>vite-imagetools</code> as a development dependency in your project.
 		</p>
@@ -111,8 +113,10 @@ export default defineConfig(() => {
 			<a
 				href="https://github.com/JonasKruckenberg/imagetools/issues/160#issuecomment-1009292026"
 				rel="noopener noreferrer"
-				target="_blank">benblazaks workaround</a
-			>. We need to add a type definition for <code>vite-imagetools</code>. We can do this by
+				target="_blank"
+			>
+				benblazaks workaround
+			</a>. We need to add a type definition for <code>vite-imagetools</code>. We can do this by
 			creating a <code>app.d.ts</code> file in the root of our project and adding the following code:
 		</p>
 		<SyntaxHighlighting language="typescript">
@@ -148,20 +152,26 @@ export default defineConfig(() => {
 			<a
 				href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture"
 				rel="noopener noreferrer"
-				target="_blank">picture</a
+				target="_blank"
 			>
+				picture
+			</a>
 			tag to load our images. This component will uses
 			<a
 				href="https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/srcset"
 				rel="noopener noreferrer"
-				target="_blank">srcset</a
+				target="_blank"
 			>
+				srcset
+			</a>
 			to automatically use the
 			<a
 				href="https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types#webp_image"
 				rel="noopener noreferrer"
-				target="_blank">WebP</a
-			> versions of our images when the browser supports it, falling back to the original image format
+				target="_blank"
+			>
+				WebP
+			</a> versions of our images when the browser supports it, falling back to the original image format
 			otherwise.
 		</p>
 		<p>Here's an example implementation of the <code>Image.svelte</code> component:</p>
@@ -174,8 +184,8 @@ export let alt: string;
 export let aspectRatio: string;
 export let sizes: string;
 export let background = 'transparent';
-export let loading: 'eager' | 'lazy' = 'eager';`}</SyntaxHighlighting
-		>
+export let loading: 'eager' | 'lazy' = 'eager';`}
+		</SyntaxHighlighting>
 		<h4>HTML</h4>
 		<SyntaxHighlighting language="svelte">
 			{`<picture style="width: 100%; aspect-ratio:{aspectRatio}; background-color: {background}">
@@ -264,8 +274,10 @@ const imageSizes = \`
 			<a
 				href="https://ericportis.com/posts/2014/srcset-sizes/#part-2"
 				rel="noopener noreferrer"
-				target="_blank">this post by Eric Portis</a
-			>.
+				target="_blank"
+			>
+				this post by Eric Portis
+			</a>.
 		</p>
 		<h4>HTML</h4>
 		<p>
@@ -274,8 +286,8 @@ const imageSizes = \`
 		<SyntaxHighlighting language="svelte">
 			{`<div class="image-container">
   <Image src={myCoolImage} sizes={imageSizes} background="#202b3f" aspectRatio="16 / 9" alt="My cool image" />
-</div>`}</SyntaxHighlighting
-		>
+</div>`}
+		</SyntaxHighlighting>
 		<p>
 			In this example, the <code>src</code> prop is set to the imported <code>myCoolImage</code>,
 			the

@@ -36,13 +36,15 @@
 			building Svelper and saved it in <a
 				href="https://github.com/shadovo/svelper/blob/main/THINGS_LEARNED.md"
 				rel="noopener noreferrer"
-				target="_blank">THINGS_LEARNED.md</a
-			> in the project.
+				target="_blank"
+			>
+				THINGS_LEARNED.md
+			</a> in the project.
 		</p>
 		<p>
-			If you need a break from coding, why not try playing one of my <a href={resolve('/games')}
-				>games</a
-			> I've included in Svelper. These games are a great way to take your mind off coding for a little
+			If you need a break from coding, why not try playing one of my <a href={resolve('/games')}>
+				games
+			</a> I've included in Svelper. These games are a great way to take your mind off coding for a little
 			while and have some fun. However, I've also found that games can be a great way to practice your
 			coding skills so the source code for each game is also linked to and available on GitHub.
 		</p>
@@ -60,8 +62,10 @@
 			So if you're interested in checking it out, feel free to take a look and let me know what you
 			think. And if you have any suggestions for how I can improve it, <a
 				href="https://github.com/shadovo/svelper/issues"
-				rel="noopener noreferrer">I'm always open to feedback!</a
+				rel="noopener noreferrer"
 			>
+				I'm always open to feedback!
+			</a>
 		</p>
 	</section>
 </Article>

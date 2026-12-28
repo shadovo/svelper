@@ -50,18 +50,20 @@
 			Check out the implementation at <a
 				href="https://github.com/shadovo/svelper/blob/main/src/lib/components/Dialog.svelte"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/.../Dialog.svelte</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/.../Dialog.svelte
+			</a>
 		</p>
 	</section>
 	<section>
 		<h3>Simple dialog</h3>
 		<p>The follwing code will show the simplest of dialogs.</p>
-		<SyntaxHighlighting language="html"
-			>{`<Dialog title="Simple dialog" bind:show={showSimpleDialog}>
+		<SyntaxHighlighting language="html">
+			{`<Dialog title="Simple dialog" bind:show={showSimpleDialog}>
 	<p>Hello world</p>
-</Dialog>`}</SyntaxHighlighting
-		>
+</Dialog>`}
+		</SyntaxHighlighting>
 		<button onclick={() => (showSimpleDialog = !showSimpleDialog)}>Show modal!</button>
 		<Dialog title="Simple dialog" bind:show={showSimpleDialog}>
 			<p>Hello world</p>
@@ -70,8 +72,8 @@
 	<section>
 		<h3>Dialog with custom header element</h3>
 		<p>The follwing code will show a dialog with a custom header.</p>
-		<SyntaxHighlighting language="html"
-			>{`<Dialog bind:show={showCustomHeaderDialog}>
+		<SyntaxHighlighting language="html">
+			{`<Dialog bind:show={showCustomHeaderDialog}>
 	{#snippet header()}
 		<div class="flex-row">
 			<img src={srcOscar} alt="Avatar of the author" height="50" width="50" />
@@ -79,8 +81,8 @@
 		</div>
 	{/snippet}
 	<p>Hello world</p>
-</Dialog>`}</SyntaxHighlighting
-		>
+</Dialog>`}
+		</SyntaxHighlighting>
 		<button onclick={() => (showCustomHeaderDialog = !showCustomHeaderDialog)}>Show modal!</button>
 		<Dialog bind:show={showCustomHeaderDialog}>
 			{#snippet header()}
@@ -95,18 +97,18 @@
 	<section>
 		<h3>Dialog with custom header and footer</h3>
 		<p>The following code will show a dialog with a custom footer.</p>
-		<SyntaxHighlighting language="javascript"
-			>{`const acceptDialog = () => {
+		<SyntaxHighlighting language="javascript">
+			{`const acceptDialog = () => {
 	acceptedDialogOption = true;
 	showCustomFooterDialog = false;
 };
 const declinedDialog = () => {
 	acceptedDialogOption = false;
 	showCustomFooterDialog = false;
-};`}</SyntaxHighlighting
-		>
-		<SyntaxHighlighting language="html"
-			>{`<Dialog bind:show={showCustomFooterDialog}>
+};`}
+		</SyntaxHighlighting>
+		<SyntaxHighlighting language="html">
+			{`<Dialog bind:show={showCustomFooterDialog}>
 	{#snippet header()}
 		<div class="flex-row">
 			<img src={srcOscar} alt="Avatar of the author" height="50" width="50" />
@@ -122,11 +124,12 @@ const declinedDialog = () => {
 			<button onclick={acceptDialog}>Sure!</button>
 		</div>
 	{/snippet}
-</Dialog>`}</SyntaxHighlighting
-		>
+</Dialog>`}
+		</SyntaxHighlighting>
 		<div class="flex-row">
-			<button onclick={() => (showCustomFooterDialog = !showCustomFooterDialog)}>Show modal!</button
-			>
+			<button onclick={() => (showCustomFooterDialog = !showCustomFooterDialog)}>
+				Show modal!
+			</button>
 			{#if acceptedDialogOption === true}
 				<p>You have accepted the info in the modal!</p>
 			{:else if acceptedDialogOption === false}
@@ -154,8 +157,8 @@ const declinedDialog = () => {
 	<section>
 		<h3>Dialog with scroll</h3>
 		<p>This will show a dialog with scroll</p>
-		<SyntaxHighlighting language="html"
-			>{`<Dialog bind:show={showScrollingDialog}>
+		<SyntaxHighlighting language="html">
+			{`<Dialog bind:show={showScrollingDialog}>
 	{#snippet header()}
 		<div class="dialog__header">
 			<h2>Hello!</h2>
@@ -166,8 +169,8 @@ const declinedDialog = () => {
 			<p>{paragraph}</p>
 		{/each}
 	</div>
-</Dialog>`}</SyntaxHighlighting
-		>
+</Dialog>`}
+		</SyntaxHighlighting>
 		<button onclick={() => (showScrollingDialog = !showScrollingDialog)}>Show modal!</button>
 		<Dialog bind:show={showScrollingDialog}>
 			{#snippet header()}
@@ -187,8 +190,10 @@ const declinedDialog = () => {
 			Check out the code at <a
 				href="https://github.com/shadovo/svelper/blob/main/src/lib/components/Dialog.svelte"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/../Dialog.svelte</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/../Dialog.svelte
+			</a>
 		</p>
 	</section>
 </Article>

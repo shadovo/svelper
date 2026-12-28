@@ -117,8 +117,10 @@
 							title="Go to Svelper on GitHub"
 							href="https://github.com/shadovo/svelper"
 							target="_blank"
-							rel="noopener noreferrer">GitHub</a
+							rel="noopener noreferrer"
 						>
+							GitHub
+						</a>
 					</li>
 				</ul>
 			</nav>

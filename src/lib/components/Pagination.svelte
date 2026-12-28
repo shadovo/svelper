@@ -40,8 +40,10 @@
 				aria-label="first page"
 				class="first pagination-button"
 				class:shown={page > 2}
-				onclick={() => (page = 0)}>1</button
+				onclick={() => (page = 0)}
 			>
+				1
+			</button>
 
 			<!-- ... -->
 			<div class:shown={page > 3} class="pagination-button pagination-more">...</div>
@@ -51,16 +53,20 @@
 				aria-label="Go to page {page - 1}"
 				class="pagination-button"
 				class:shown={page > 1 && page < 4}
-				onclick={() => (page = page - 2)}>{page - 1}</button
+				onclick={() => (page = page - 2)}
 			>
+				{page - 1}
+			</button>
 
 			<!-- previous page -->
 			<button
 				aria-label="Go to page {page}"
 				class="pagination-button"
 				class:shown={page > 0}
-				onclick={() => (page = page - 1)}>{page}</button
+				onclick={() => (page = page - 1)}
 			>
+				{page}
+			</button>
 
 			<!-- current page -->
 			<button aria-label="current page" class="pagination-button shown" disabled>{page + 1}</button>
@@ -70,16 +76,20 @@
 				aria-label="Go to page {page + 2}"
 				class="pagination-button"
 				class:shown={page < maxPage}
-				onclick={() => (page = page + 1)}>{page + 2}</button
+				onclick={() => (page = page + 1)}
 			>
+				{page + 2}
+			</button>
 
 			<!-- next next page -->
 			<button
 				aria-label="Go to page {page + 3}"
 				class="pagination-button"
 				class:shown={page > maxPage - 4 && page < maxPage - 1}
-				onclick={() => (page = page + 2)}>{page + 3}</button
+				onclick={() => (page = page + 2)}
 			>
+				{page + 3}
+			</button>
 
 			<!-- ... -->
 			<div class:shown={page < maxPage - 3} class="pagination-button pagination-more">...</div>
@@ -89,8 +99,10 @@
 				aria-label="last page"
 				class="pagination-button last"
 				class:shown={page < maxPage - 2}
-				onclick={() => (page = maxPage)}>{maxPage + 1}</button
+				onclick={() => (page = maxPage)}
 			>
+				{maxPage + 1}
+			</button>
 		</div>
 
 		<!-- arrow next -->

@@ -42,16 +42,19 @@
 		<div class="text">
 			<div class="top-row">
 				{#if article.origin.author}
-					<span class="author"
-						><strong>{article.origin.author.name}</strong
-						>{#if article.origin.publication !== article.origin.author.name}<span
-								class="publication">{' @ ' + article.origin.publication}</span
-							>{/if}</span
-					>
+					<span class="author">
+						<strong>
+							{article.origin.author.name}
+						</strong>{#if article.origin.publication !== article.origin.author.name}<span
+								class="publication"
+							>
+								{' @ ' + article.origin.publication}
+							</span>{/if}
+					</span>
 					{#if article.meta.publishedDate}
-						<span class="date" title={article.meta.publishedDate}
-							>{relativeTimeFromDates(new Date(article.meta.publishedDate))}</span
-						>
+						<span class="date" title={article.meta.publishedDate}>
+							{relativeTimeFromDates(new Date(article.meta.publishedDate))}
+						</span>
 					{/if}
 				{/if}
 			</div>

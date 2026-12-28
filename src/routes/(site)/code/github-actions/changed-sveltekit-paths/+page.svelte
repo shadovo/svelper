@@ -176,8 +176,9 @@ jobs:
 				href="https://github.com/shadovo/svelper/blob/main/.github/workflows/comment-changed-sveltekit-urls.yml"
 				target="_blank"
 				rel="noopener noreferrer"
-				>github.com/shadovo/svelper/.../comment-changed-sveltekit-urls.yml</a
 			>
+				github.com/shadovo/svelper/.../comment-changed-sveltekit-urls.yml
+			</a>
 		</p>
 	</section>
 	<section>
@@ -283,8 +284,9 @@ export default function getChangedPagePaths(sveltekitProjectPath, changedFiles) 
 				href="https://github.com/shadovo/svelper/blob/main/.github/scripts/detect-changed-sveltekit-paths.js"
 				target="_blank"
 				rel="noopener noreferrer"
-				>github.com/shadovo/svelper/.../detect-changed-sveltekit-paths.js</a
 			>
+				github.com/shadovo/svelper/.../detect-changed-sveltekit-paths.js
+			</a>
 		</p>
 	</section>
 	<section>
@@ -335,8 +337,10 @@ jobs:
 			<a
 				href="https://github.com/shadovo/svelper/blob/main/.github/workflows/comment-changed-urls.yml"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/.../comment-changed-urls.yml</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/.../comment-changed-urls.yml
+			</a>
 		</p>
 	</section>
 </Article>

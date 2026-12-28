@@ -64,9 +64,9 @@
 	});
 </script>
 
-<code style:display={formattedCode ? 'none' : ''} class="placeholder" bind:this={fakeCodeEl}
-	>{@render children?.()}</code
->
+<code style:display={formattedCode ? 'none' : ''} class="placeholder" bind:this={fakeCodeEl}>
+	{@render children?.()}
+</code>
 
 {#if formattedCode}
 	<div>

@@ -18,8 +18,10 @@
 			Check out the implementation at <a
 				href="https://github.com/shadovo/svelper/blob/main/src/lib/components/SyntaxHighlighting.svelte"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/.../SyntaxHighlighting.svelte</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/.../SyntaxHighlighting.svelte
+			</a>
 		</p>
 		<p>The following code:</p>
 		<SyntaxHighlighting language="html">
@@ -40,8 +42,8 @@
 			The syntax highlighting colors are defined via css variables. This page uses the following
 			colors for light and dark mode.
 		</p>
-		<SyntaxHighlighting language="css"
-			>{`	:global(:root) {
+		<SyntaxHighlighting language="css">
+			{`	:global(:root) {
 	--prism-background: none;
 	--prism-text: #000000;
 	--prism-text-shadow: 0 1px white;
@@ -77,8 +79,8 @@
 		--prism-function: #e6db74;
 		--prism-regex: #fd971f;
 	}
-}`}</SyntaxHighlighting
-		>
+}`}
+		</SyntaxHighlighting>
 	</section>
 	<section>
 		<h3>Implementation</h3>
@@ -86,15 +88,19 @@
 			This implementation is pretty much a copy of Phptuts implementation at <a
 				href="https://github.com/phptuts/Svelte-PrismJS"
 				target="_blank"
-				rel="noopener noreferrer">github.com/phptuts/Svelte-PrismJS</a
-			> exept that it uses css vars to allow for easy light/dark mode switching.
+				rel="noopener noreferrer"
+			>
+				github.com/phptuts/Svelte-PrismJS
+			</a> exept that it uses css vars to allow for easy light/dark mode switching.
 		</p>
 		<p>
 			This implementation can be found at <a
 				href="https://github.com/shadovo/svelper/blob/main/src/lib/components/SyntaxHighlighting.svelte"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/../SyntaxHighlighting.svelte</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/../SyntaxHighlighting.svelte
+			</a>
 		</p>
 	</section>
 </Article>

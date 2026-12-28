@@ -166,9 +166,9 @@
 <div class="board {game.status}">
 	<div class="stats">
 		<div class="stat">
-			<span class="value"
-				>{game.mines - game.board.flat().filter((cell) => cell.isFlagged).length}</span
-			>
+			<span class="value">
+				{game.mines - game.board.flat().filter((cell) => cell.isFlagged).length}
+			</span>
 		</div>
 		<div class="stat">
 			<button

@@ -30,8 +30,10 @@ breathing techique as Svelte component. - A collection fun stuff"
 			Check out the implementation at <a
 				href="https://github.com/shadovo/svelper/blob/main/src/lib/tools/BreathingTechnique.svelte"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/.../BreathingTechnique.svelte</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/.../BreathingTechnique.svelte
+			</a>
 		</p>
 	</section>
 	<section>
@@ -61,9 +63,9 @@ const breathOutConfig = {
 	<section>
 		<p>
 			This game is also available in an embed version at
-			<a href={resolve('/embeds/v1/breath')} target="_blank"
-				>https://www.svelper.com/embeds/v1/breath</a
-			>
+			<a href={resolve('/embeds/v1/breath')} target="_blank">
+				https://www.svelper.com/embeds/v1/breath
+			</a>
 		</p>
 	</section>
 
