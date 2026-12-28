@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import SvelperLogo from '$lib/svg/SvelperLogo.svelte';
-	import GitHubLogo from '$lib/svg/GitHubLogo.svelte';
+	import SvelperLogo from '#lib/svg/SvelperLogo.svelte';
+	import GitHubLogo from '#lib/svg/GitHubLogo.svelte';
 	import { beforeNavigate } from '$app/navigation';
 
 	let sidebarEle: HTMLDialogElement | null = $state(null);
@@ -35,7 +35,7 @@
 		<div class="content">
 			<div class="logo">
 				<h1>
-					<a href={resolve('/')}>
+					<a href={resolve('')}>
 						<SvelperLogo />
 					</a>
 				</h1>
@@ -43,16 +43,16 @@
 			<nav>
 				<ul>
 					<li aria-current={page.url.pathname === '/' ? 'page' : undefined}>
-						<a href={resolve('/')}>Home</a>
+						<a href={resolve('')}>Home</a>
 					</li>
 					<li aria-current={page.url.pathname.startsWith('/widgets') ? 'page' : undefined}>
-						<a href={resolve('/widgets')}>Widgets</a>
+						<a href={resolve('widgets')}>Widgets</a>
 					</li>
 					<li aria-current={page.url.pathname.startsWith('/about') ? 'page' : undefined}>
-						<a href={resolve('/about')}>About</a>
+						<a href={resolve('about')}>About</a>
 					</li>
 					<li aria-current={page.url.pathname.startsWith('/cookie') ? 'page' : undefined}>
-						<a href={resolve('/cookies')}>Cookies</a>
+						<a href={resolve('cookies')}>Cookies</a>
 					</li>
 				</ul>
 			</nav>
@@ -101,16 +101,16 @@
 			<nav>
 				<ul>
 					<li aria-current={page.url.pathname === '/' ? 'page' : undefined}>
-						<a href={resolve('/')}>Home</a>
+						<a href={resolve('')}>Home</a>
 					</li>
 					<li aria-current={page.url.pathname.startsWith('/widgets') ? 'page' : undefined}>
-						<a href={resolve('/widgets')}>Widgets</a>
+						<a href={resolve('widgets')}>Widgets</a>
 					</li>
 					<li aria-current={page.url.pathname.startsWith('/about') ? 'page' : undefined}>
-						<a href={resolve('/about')}>About</a>
+						<a href={resolve('about')}>About</a>
 					</li>
 					<li aria-current={page.url.pathname.startsWith('/cookie') ? 'page' : undefined}>
-						<a href={resolve('/cookies')}>Cookies</a>
+						<a href={resolve('cookies')}>Cookies</a>
 					</li>
 					<li>
 						<a

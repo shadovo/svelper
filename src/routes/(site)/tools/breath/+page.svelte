@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import Article from '$lib/components/Article.svelte';
-	import BreathingTechnique from '$lib/tools/BreathingTechnique.svelte';
-	import SyntaxHighlighting from '$lib/components/SyntaxHighlighting.svelte';
+	import Article from '#lib/components/Article.svelte';
+	import BreathingTechnique from '#lib/tools/BreathingTechnique.svelte';
+	import SyntaxHighlighting from '#lib/components/SyntaxHighlighting.svelte';
 	import breathingHeroImage from '$img/tools/breath.png?w=2400;1600;1200;800;400&imagetools';
 
 	const boxBreathing = {
@@ -63,7 +63,7 @@ const breathOutConfig = {
 	<section>
 		<p>
 			This game is also available in an embed version at
-			<a href={resolve('/embeds/v1/breath')} target="_blank">
+			<a href={resolve('embeds/v1/breath')} target="_blank">
 				https://www.svelper.com/embeds/v1/breath
 			</a>
 		</p>

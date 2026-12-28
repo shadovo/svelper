@@ -6,7 +6,7 @@ import {
 	shadovoProfileImage,
 } from './images';
 import { get as getTag, type Tag } from './tags';
-import { notEmpty } from '$lib/utils/helpers';
+import { notEmpty } from '#lib/utils/helpers.ts';
 import type { Picture } from 'vite-imagetools';
 
 export type ArticlePromo = {

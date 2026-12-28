@@ -23,7 +23,7 @@
 	</p>
 	<p>
 		Check out how Svelper uses it in the <a
-			href={resolve('/code/components/vite-imagetools-in-sveltekit')}
+			href={resolve('code/components/vite-imagetools-in-sveltekit')}
 		>
 			vite-imagetools-in-sveltekit
 		</a> component.

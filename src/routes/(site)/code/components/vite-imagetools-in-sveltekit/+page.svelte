@@ -1,6 +1,6 @@
 <script>
-	import Article from '$lib/components/Article.svelte';
-	import SyntaxHighlighting from '$lib/components/SyntaxHighlighting.svelte';
+	import Article from '#lib/components/Article.svelte';
+	import SyntaxHighlighting from '#lib/components/SyntaxHighlighting.svelte';
 </script>
 
 <svelte:head>
@@ -239,7 +239,7 @@ img {
 			page:
 		</p>
 		<SyntaxHighlighting language="javascript">
-			{`import Image from '$lib/components/Image.svelte';
+			{`import Image from '#lib/components/Image.svelte';
 import myCoolImage from '../images/my-cool-image.png?w=800;600;275&imagetools';
 
 const imageSizes = \`

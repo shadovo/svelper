@@ -1,5 +1,8 @@
 import { defineConfig } from 'vite';
 import { sveltekit } from '@sveltejs/kit/vite';
+import adapter from '@sveltejs/adapter-vercel';
+import preprocess from 'svelte-preprocess';
+import autoprefixer from 'autoprefixer';
 import { imagetools } from 'vite-imagetools';
 import path from 'path';
 
@@ -20,7 +23,27 @@ export default defineConfig(() => {
 					return new URLSearchParams();
 				},
 			}),
-			sveltekit(),
+			sveltekit({
+				// Consult https://github.com/sveltejs/svelte-preprocess
+				// for more information about preprocessors
+				preprocess: preprocess({
+					postcss: {
+						plugins: [autoprefixer()],
+					},
+				}),
+				inspector: {
+					holdMode: true,
+					toggleButtonPos: 'bottom-right',
+				},
+				inlineStyleThreshold: 10000,
+				adapter: adapter({
+					runtime: 'nodejs26.x',
+				}),
+				alias: {
+					$img: path.resolve('src/images'),
+					$data: path.resolve('src/data'),
+				},
+			}),
 		],
 		resolve: {
 			alias: {
