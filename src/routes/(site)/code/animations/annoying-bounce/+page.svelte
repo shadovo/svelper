@@ -1,6 +1,6 @@
 <script>
-	import Article from '$lib/components/Article.svelte';
-	import SyntaxHighlighting from '$lib/components/SyntaxHighlighting.svelte';
+	import Article from '#lib/components/Article.svelte';
+	import SyntaxHighlighting from '#lib/components/SyntaxHighlighting.svelte';
 
 	let animationRunning = $state(false);
 </script>

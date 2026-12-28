@@ -1,6 +1,6 @@
 <script>
-	import Article from '$lib/components/Article.svelte';
-	import SyntaxHighlight from '$lib/components/SyntaxHighlighting.svelte';
+	import Article from '#lib/components/Article.svelte';
+	import SyntaxHighlight from '#lib/components/SyntaxHighlighting.svelte';
 </script>
 
 <svelte:head>

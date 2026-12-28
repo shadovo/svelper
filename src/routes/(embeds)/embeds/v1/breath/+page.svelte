@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import BreathingTechnique, { type BreathConfig } from '$lib/tools/BreathingTechnique.svelte';
+	import BreathingTechnique, { type BreathConfig } from '#lib/tools/BreathingTechnique.svelte';
 
 	let breathInTime = $state(4000);
 	let breathInHold = $state(700);

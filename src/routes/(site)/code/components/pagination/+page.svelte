@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Article from '$lib/components/Article.svelte';
-	import Pagination from '$lib/components/Pagination.svelte';
-	import SyntaxHighlighting from '$lib/components/SyntaxHighlighting.svelte';
-	import lorem from '$lib/utils/lorem-ipsum';
+	import Article from '#lib/components/Article.svelte';
+	import Pagination from '#lib/components/Pagination.svelte';
+	import SyntaxHighlighting from '#lib/components/SyntaxHighlighting.svelte';
+	import lorem from '#lib/utils/lorem-ipsum.ts';
 
 	const smallItems = Array.from({ length: 20 }, (_, i) => `Item ${i + 1}`);
 

@@ -1,10 +1,10 @@
 import path from 'path';
 import fs from 'fs';
 
-// Note: This regex only matches imports from $lib/ or relative paths (./  ../).
+// Note: This regex only matches imports from #lib/ or relative paths (./  ../).
 // It does not detect imports from npm packages or absolute paths.
 // Changes to node_modules dependencies won't be detected.
-const MATCH_IMPORTS = /import\s+(?:[\w*\s{},]+\s+from\s+?|)["']((?:\$lib\/|\.+\/).*?)["']/g;
+const MATCH_IMPORTS = /import\s+(?:[\w*\s{},]+\s+from\s+?|)["']((?:#lib\/|\.+\/).*?)["']/g;
 
 const PAGE_FILES = ['+page.svelte', '+page.js', '+page.ts'];
 const LAYOUT_FILES = ['+layout.svelte', '+layout.js', '+layout.ts'];
@@ -86,7 +86,7 @@ function fileContainsChangedDependencies(
 			if (dep.match(/^\.+\//)) {
 				return path.join(path.dirname(filePath), dep);
 			}
-			return dep.replace('$lib', 'src/lib');
+			return dep.replace('#lib', 'src/lib');
 		})
 		.map((depPath) => {
 			if (path.extname(depPath) === '') {

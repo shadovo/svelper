@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Article from '$lib/components/Article.svelte';
-	import createSoundboard from '$lib/utils/audio/soundboard';
-	import SyntaxHighlighting from '$lib/components/SyntaxHighlighting.svelte';
-	import noteFrequencies from '$lib/utils/audio/note-frequencies';
+	import Article from '#lib/components/Article.svelte';
+	import createSoundboard from '#lib/utils/audio/soundboard.ts';
+	import SyntaxHighlighting from '#lib/components/SyntaxHighlighting.svelte';
+	import noteFrequencies from '#lib/utils/audio/note-frequencies.ts';
 	import soundboardHeroImage from '$img/tools/soundboard.png?w=2400;1600;1200;800;400&imagetools';
 
 	type BassNote = [string, number];

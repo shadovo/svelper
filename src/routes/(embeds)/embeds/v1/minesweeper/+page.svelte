@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 	import { page } from '$app/state';
-	import Minesweeper from '$lib/games/Minesweeper.svelte';
+	import Minesweeper from '#lib/games/Minesweeper.svelte';
 
 	let columns: string | undefined;
 	let rows: string | undefined;

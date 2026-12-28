@@ -1,6 +1,6 @@
 <script>
-	import Article from '$lib/components/Article.svelte';
-	import SyntaxHighlighting from '$lib/components/SyntaxHighlighting.svelte';
+	import Article from '#lib/components/Article.svelte';
+	import SyntaxHighlighting from '#lib/components/SyntaxHighlighting.svelte';
 </script>
 
 <svelte:head>
@@ -195,9 +195,9 @@ jobs:
 			{`import path from 'path';
 import fs from 'fs';
 
-// Note: Only detects imports from $lib/ or relative paths (./ ../)
+// Note: Only detects imports from #lib/ or relative paths (./ ../)
 // Changes to npm packages won't be detected
-const MATCH_IMPORTS = /import\\s+(?:[\\w*\\s{},]+\\s+from\\s+?|)["']((?:\\$lib\\/|\\.+\\/).*?)["']/g;
+const MATCH_IMPORTS = /import\\s+(?:[\\w*\\s{},]+\\s+from\\s+?|)["']((?:#lib\\/|\\.+\\/).*?)["']/g;
 
 const PAGE_FILES = ['+page.svelte', '+page.js', '+page.ts'];
 const LAYOUT_FILES = ['+layout.svelte', '+layout.js', '+layout.ts'];
@@ -246,7 +246,7 @@ function fileContainsChangedDependencies(sveltekitProjectPath, filePath, changed
 		if (dep.match(/^\\.+\\//)) {
 			return path.join(path.dirname(filePath), dep);
 		}
-		return dep.replace('$lib', 'src/lib');
+		return dep.replace('#lib', 'src/lib');
 	}).map(depPath => {
 		if (path.extname(depPath) === '') {
 			const fullDep = path.join(sveltekitProjectPath, depPath);
