@@ -64,31 +64,33 @@
 			Check out the code at <a
 				href="https://github.com/shadovo/svelper/blob/main/src/lib/components/Pagination.svelte"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/../Pagination.svelte</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/../Pagination.svelte
+			</a>
 		</p>
 	</section>
 	<section>
 		<h3>Paginate list of strings</h3>
-		<SyntaxHighlighting language="javascript"
-			>{`
+		<SyntaxHighlighting language="javascript">
+			{`
 		const smallItems = [
 			'Item 1',
 			'Item 2',
 			//...
 			'Item 20',
 		]
-	`}</SyntaxHighlighting
-		>
-		<SyntaxHighlighting language="html"
-			>{`	
+	`}
+		</SyntaxHighlighting>
+		<SyntaxHighlighting language="html">
+			{`	
 	<Pagination items={smallItems} itemsPerPage={4}>
 		{#snippet children(item)}
 			<p>{item}</p>
 		{/snippet}
 	</Pagination>	
-	`}</SyntaxHighlighting
-		>
+	`}
+		</SyntaxHighlighting>
 		<Pagination items={smallItems} itemsPerPage={4}>
 			{#snippet children(item)}
 				<p>{item}</p>
@@ -97,8 +99,8 @@
 	</section>
 	<section>
 		<h3>Paginate list of objects</h3>
-		<SyntaxHighlighting language="javascript"
-			>{`	
+		<SyntaxHighlighting language="javascript">
+			{`	
 		const items = [{
 			title: 'Item 1',
 			text: 'Lorem ipsum...'
@@ -111,10 +113,10 @@
 			title: 'Item 30',
 			text: 'Sed malesuada...'
 		}]
-	`}</SyntaxHighlighting
-		>
-		<SyntaxHighlighting language="html"
-			>{`
+	`}
+		</SyntaxHighlighting>
+		<SyntaxHighlighting language="html">
+			{`
 		<Pagination {items} itemsPerPage={4}>
 			{#snippet children(item)}
 				<div class="row">
@@ -123,8 +125,8 @@
 				</div>
 			{/snippet}
 		</Pagination>
-	`}</SyntaxHighlighting
-		>
+	`}
+		</SyntaxHighlighting>
 
 		<Pagination items={largeItems} itemsPerPage={4}>
 			{#snippet children(item)}

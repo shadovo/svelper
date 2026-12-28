@@ -21,8 +21,10 @@
 			Check out the implementation at <a
 				href="https://github.com/shadovo/svelper/blob/main/src/lib/games/Minesweeper.svelte"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/.../Minesweeper.svelte</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/.../Minesweeper.svelte
+			</a>
 		</p>
 	</section>
 	<section>
@@ -31,9 +33,9 @@
 	<section>
 		<p>
 			This game is also available in an embed version at
-			<a href={resolve('/embeds/v1/minesweeper')} target="_blank"
-				>https://www.svelper.com/embeds/v1/minesweeper</a
-			>
+			<a href={resolve('/embeds/v1/minesweeper')} target="_blank">
+				https://www.svelper.com/embeds/v1/minesweeper
+			</a>
 		</p>
 	</section>
 </Article>

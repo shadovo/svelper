@@ -27,8 +27,8 @@
 		>
 			Play animation
 		</button>
-		<SyntaxHighlighting language="css"
-			>{`@keyframes annoying-bounce {
+		<SyntaxHighlighting language="css">
+			{`@keyframes annoying-bounce {
 	0% {
 		transform: translateY(0);
 	}
@@ -51,8 +51,8 @@
 
 .annoyingBounce {
 	animation: annoying-bounce 1s 2 ease-in-out;
-}`}</SyntaxHighlighting
-		>
+}`}
+		</SyntaxHighlighting>
 	</section>
 </Article>
 

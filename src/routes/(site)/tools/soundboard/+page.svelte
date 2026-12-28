@@ -158,16 +158,20 @@
 		<p>
 			Let me first prefix this with I have no knowledge of music, harmonies, scales or rhythm. This
 			is just to explore the different sounds that could be produced by the <a
-				href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API">Web Aduio API</a
+				href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API"
 			>
+				Web Aduio API
+			</a>
 			on the fly instead of bundeling MP3s.
 		</p>
 		<p>
 			Check out the implementation at <a
 				href="https://github.com/shadovo/svelper/blob/main/src/lib/utils/soundboard.svelte"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/.../soundboard.svelte</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/.../soundboard.svelte
+			</a>
 		</p>
 	</section>
 	<section>
@@ -183,8 +187,8 @@
 		<div class="sidescroll">
 			<table class="notes">
 				<tbody>
-					<tr
-						><th></th>
+					<tr>
+						<th></th>
 						{#each octaves as octave (octave)}
 							<th>{octave}</th>
 						{/each}
@@ -196,9 +200,9 @@
 							</td>
 							{#each octaves as octave (octave)}
 								<td>
-									<button onclick={() => soundboard.playNotes([`${note}${octave}`])}
-										>{`${note}${octave}`}</button
-									>
+									<button onclick={() => soundboard.playNotes([`${note}${octave}`])}>
+										{`${note}${octave}`}
+									</button>
 								</td>
 							{/each}
 						</tr>
@@ -212,8 +216,8 @@
 		<div class="sidescroll">
 			<table class="notes">
 				<tbody>
-					<tr
-						><th></th>
+					<tr>
+						<th></th>
 						{#each octaves as octave (octave)}
 							<th>{octave}</th>
 						{/each}
@@ -225,9 +229,9 @@
 							</td>
 							{#each octaves as octave (octave)}
 								<td>
-									<button onclick={() => soundboard.playBass([`${note}${octave}`], 2)}
-										>{`${note}${octave}`}</button
-									>
+									<button onclick={() => soundboard.playBass([`${note}${octave}`], 2)}>
+										{`${note}${octave}`}
+									</button>
 								</td>
 							{/each}
 						</tr>
@@ -247,8 +251,10 @@
 			Check out the implementation at <a
 				href="https://github.com/shadovo/svelper/blob/main/src/routes/(site)/tools/soundboard/%2Bpage.svelte"
 				target="_blank"
-				rel="noopener noreferrer">github.com/shadovo/svelper/.../soundboard/+page.svelte</a
+				rel="noopener noreferrer"
 			>
+				github.com/shadovo/svelper/.../soundboard/+page.svelte
+			</a>
 		</p>
 		<SyntaxHighlighting language="javascript">
 			{`

@@ -15,14 +15,17 @@
 	<p>
 		If you would like to optimize the size of your images, you can use the <a
 			href="https://github.com/JonasKruckenberg/imagetools/tree/main/packages/vite"
-			rel="noopener noreferrer">vite-imagetools</a
+			rel="noopener noreferrer"
 		>
+			vite-imagetools
+		</a>
 		plugin.
 	</p>
 	<p>
 		Check out how Svelper uses it in the <a
 			href={resolve('/code/components/vite-imagetools-in-sveltekit')}
-			>vite-imagetools-in-sveltekit</a
-		> component.
+		>
+			vite-imagetools-in-sveltekit
+		</a> component.
 	</p>
 </section>

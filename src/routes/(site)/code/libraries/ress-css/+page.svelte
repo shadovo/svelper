@@ -19,7 +19,7 @@
 			target="_blank"
 			rel="noopener noreferrer"
 		>
-			github.com/filipelinhares/ress</a
-		>.
+			github.com/filipelinhares/ress
+		</a>.
 	</p>
 </section>

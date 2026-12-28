@@ -19,8 +19,10 @@
 		<p>
 			Thanks for checking out the site! Feel free to use any and all parts of the code available at <a
 				target="_blank"
-				href="https://github.com/shadovo/svelper">github</a
-			> ♥ Oscar.
+				href="https://github.com/shadovo/svelper"
+			>
+				github
+			</a> ♥ Oscar.
 		</p>
 	</footer>
 </div>
