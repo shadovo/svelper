@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { untrack } from 'svelte';
+
 	type Cell = { isMine: boolean; isRevealed: boolean; isFlagged: boolean; adjacentMines: number };
 	type Board = Cell[][];
 
@@ -23,7 +25,9 @@
 
 	let { columns = '9', rows = '10', mines = '10' }: Props = $props();
 
-	let game: Game = $state(createInitialGame(Number(columns), Number(rows), Number(mines)));
+	let game: Game = $state(
+		untrack(() => createInitialGame(Number(columns), Number(rows), Number(mines))),
+	);
 
 	function createInitialGame(cols: number, rws: number, mns: number): Game {
 		const board: Cell[][] = [];
@@ -198,8 +202,7 @@
 								e.preventDefault();
 								cellRightClicked(j, i);
 							}}
-							class:revealed={cell.isRevealed}
-							class:mine={cell.isRevealed && cell.isMine}
+							class={{ revealed: cell.isRevealed, mine: cell.isRevealed && cell.isMine }}
 						>
 							{#if cell.isRevealed}
 								{#if cell.isMine}

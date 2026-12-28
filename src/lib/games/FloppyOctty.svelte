@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { browser } from '$app/env';
 	import { Tween } from 'svelte/motion';
-	import { onMount } from 'svelte';
+	import { onMount, untrack } from 'svelte';
 
 	type BottomPillar = { top: number; x: number; scored?: boolean };
 
@@ -12,8 +12,9 @@
 
 	let { width = '300', height = '450' }: Props = $props();
 
-	const GAME_WIDTH = Math.max(300, parseInt(width));
-	const GAME_HEIGHT = Math.max(300, parseInt(height));
+	// The canvas size is fixed once the game has been created
+	const GAME_WIDTH = untrack(() => Math.max(300, parseInt(width)));
+	const GAME_HEIGHT = untrack(() => Math.max(300, parseInt(height)));
 	const PIXEL_RATIO = browser ? window.devicePixelRatio : 1;
 	const RELATIVE_WIDTH = relativeSize(GAME_WIDTH);
 	const RELATIVE_HEIGHT = relativeSize(GAME_HEIGHT);
@@ -203,8 +204,7 @@
 </script>
 
 <div
-	class="game-container"
-	class:playing={gameInitiated && !octtyIsDead}
+	class={['game-container', { playing: gameInitiated && !octtyIsDead }]}
 	style="width: {GAME_WIDTH}px; height: {GAME_HEIGHT}px;"
 >
 	<canvas

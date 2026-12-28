@@ -6,7 +6,9 @@
 	},
 	"type": "module",
 	"imports": {
-		"#lib/*": "./src/lib/*"
+		"#lib/*": "./src/lib/*",
+		"#img/*": "./src/images/*",
+		"#data/*": "./src/data/*"
 	},
 	"engines": {
 		"node": ">=24 <27"

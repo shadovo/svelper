@@ -2,7 +2,7 @@
 	import { resolve } from '$app/paths';
 	import Article from '#lib/components/Article.svelte';
 	import FloppyOctty from '#lib/games/FloppyOctty.svelte';
-	import floppyOcctyHeroImage from '$img/games/floppy-octty.png?w=2400;1600;1200;800;400&imagetools';
+	import floppyOcctyHeroImage from '#img/games/floppy-octty.png?w=2400;1600;1200;800;400&imagetools';
 </script>
 
 <svelte:head>

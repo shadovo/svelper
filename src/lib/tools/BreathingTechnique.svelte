@@ -5,7 +5,7 @@
 <script lang="ts">
 	import { Tween } from 'svelte/motion';
 	import { fade, fly } from 'svelte/transition';
-	import { onDestroy } from 'svelte';
+	import { onDestroy, untrack } from 'svelte';
 	import createSoundboard from '../utils/audio/soundboard';
 
 	type BreathAlert = { vibrationPattern: number[]; soundPattern: string[][] };
@@ -68,7 +68,10 @@
 	let breathTimeout: ReturnType<typeof setTimeout>;
 	let delayTimeout: ReturnType<typeof setTimeout>;
 
-	let breath = new Tween(0, { duration: breathOutConfig.duration, delay: 0 });
+	let breath = new Tween(0, {
+		duration: untrack(() => breathOutConfig.duration),
+		delay: 0,
+	});
 
 	function changeAlert(config: BreathAlert) {
 		if (vibration) {

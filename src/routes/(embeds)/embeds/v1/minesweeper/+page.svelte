@@ -3,15 +3,10 @@
 	import { page } from '$app/state';
 	import Minesweeper from '#lib/games/Minesweeper.svelte';
 
-	let columns: string | undefined;
-	let rows: string | undefined;
-	let mines: string | undefined;
-
-	if (browser) {
-		columns = page.url.searchParams.get('columns') ?? undefined;
-		rows = page.url.searchParams.get('rows') ?? undefined;
-		mines = page.url.searchParams.get('mines') ?? undefined;
-	}
+	const params = browser ? page.url.searchParams : undefined;
+	const columns = params?.get('columns') ?? undefined;
+	const rows = params?.get('rows') ?? undefined;
+	const mines = params?.get('mines') ?? undefined;
 </script>
 
 <svelte:head>

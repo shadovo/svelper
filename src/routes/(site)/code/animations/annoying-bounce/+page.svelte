@@ -21,7 +21,7 @@
 			something.
 		</p>
 		<button
-			class:annoyingBounce={animationRunning}
+			class={{ annoyingBounce: animationRunning }}
 			onclick={() => (animationRunning = true)}
 			onanimationend={() => (animationRunning = false)}
 		>
