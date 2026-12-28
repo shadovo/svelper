@@ -8,10 +8,19 @@ This is the source for [www.svelper.com](http://www.svelper.com) which is a for 
 
 ## Developing
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+Use the Node.js version in `.nvmrc`. After installing dependencies with `npm install`, start a development server:
 
 ```bash
 npm run dev
+```
+
+## Testing
+
+Run the smoke tests (they build and preview the site first):
+
+```bash
+npx playwright install chromium
+npm test
 ```
 
 ## Building

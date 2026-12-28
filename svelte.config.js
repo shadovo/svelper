@@ -25,7 +25,7 @@ const config = {
 			assets: 'build',
 			fallback: null,
 			precompress: true,
-			runtime: 'nodejs24.x',
+			runtime: 'nodejs26.x',
 		}),
 		alias: {
 			$img: path.resolve('src/images'),
