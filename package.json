@@ -5,6 +5,9 @@
 		"name": "Oscar Rundh"
 	},
 	"type": "module",
+	"engines": {
+		"node": ">=24 <27"
+	},
 	"scripts": {
 		"dev": "vite dev --open",
 		"build": "vite build",
@@ -21,10 +24,10 @@
 		"@eslint/compat": "^2.0.3",
 		"@eslint/js": "^10.0.1",
 		"@playwright/test": "^1.58.2",
-		"@sveltejs/adapter-vercel": "^6.3.2",
+		"@sveltejs/adapter-vercel": "~6.3.5",
 		"@sveltejs/kit": "^2.53.0",
 		"@sveltejs/vite-plugin-svelte": "^6.2.4",
-		"@types/node": "^25.3.0",
+		"@types/node": "^26.6.12",
 		"@types/prismjs": "^1.26.6",
 		"@typescript-eslint/eslint-plugin": "^8.57.0",
 		"@typescript-eslint/parser": "^8.57.0",
