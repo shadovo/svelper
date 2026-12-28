@@ -14,8 +14,8 @@ jobs:
       security-events: write
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - uses: treosh/lighthouse-ci-action@v10
+      - uses: actions/checkout@v7
+      - uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: './.lighthouse/lighthouserc.cjs'
           # uploadArtifacts: true # save results as an action artifacts
@@ -39,9 +39,9 @@ jobs:
       security-events: write
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - run: echo "target_url ${{ github.event.deployment_status.target_url }}"
-      - uses: treosh/lighthouse-ci-action@v10
+      - uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: './.lighthouse/lighthouserc.cjs'
           # uploadArtifacts: true # save results as an action artifacts
