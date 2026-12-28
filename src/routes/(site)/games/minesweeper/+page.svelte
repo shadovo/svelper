@@ -2,7 +2,7 @@
 	import { resolve } from '$app/paths';
 	import Article from '#lib/components/Article.svelte';
 	import Minesweeper from '#lib/games/Minesweeper.svelte';
-	import minesweeperHeroImage from '$img/games/minesweeper.png?w=2400;1600;1200;800;400&imagetools';
+	import minesweeperHeroImage from '#img/games/minesweeper.png?w=2400;1600;1200;800;400&imagetools';
 </script>
 
 <svelte:head>

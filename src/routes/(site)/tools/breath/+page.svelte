@@ -3,7 +3,7 @@
 	import Article from '#lib/components/Article.svelte';
 	import BreathingTechnique from '#lib/tools/BreathingTechnique.svelte';
 	import SyntaxHighlighting from '#lib/components/SyntaxHighlighting.svelte';
-	import breathingHeroImage from '$img/tools/breath.png?w=2400;1600;1200;800;400&imagetools';
+	import breathingHeroImage from '#img/tools/breath.png?w=2400;1600;1200;800;400&imagetools';
 
 	const boxBreathing = {
 		duration: 4000,

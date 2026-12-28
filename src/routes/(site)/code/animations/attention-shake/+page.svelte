@@ -18,7 +18,7 @@
 	<section>
 		<p>This is a shaking animation to grab attention.</p>
 		<button
-			class:attentionShake={animattionRunning}
+			class={{ attentionShake: animattionRunning }}
 			onclick={() => (animattionRunning = true)}
 			onanimationend={() => (animattionRunning = false)}
 		>

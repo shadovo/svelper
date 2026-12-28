@@ -81,7 +81,7 @@
 </header>
 <dialog
 	bind:this={sidebarEle}
-	class:isOpen={showSidebar}
+	class={{ isOpen: showSidebar }}
 	onclick={sidebarClick}
 	onclose={() => (showSidebar = false)}
 >

@@ -3,13 +3,9 @@
 	import { page } from '$app/state';
 	import FloppyOctty from '#lib/games/FloppyOctty.svelte';
 
-	let width: string | undefined;
-	let height: string | undefined;
-
-	if (browser) {
-		width = page.url.searchParams.get('width') ?? undefined;
-		height = page.url.searchParams.get('height') ?? undefined;
-	}
+	const params = browser ? page.url.searchParams : undefined;
+	const width = params?.get('width') ?? undefined;
+	const height = params?.get('height') ?? undefined;
 </script>
 
 <svelte:head>

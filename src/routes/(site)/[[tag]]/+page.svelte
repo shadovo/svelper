@@ -1,6 +1,6 @@
 <script lang="ts">
 	import ArticleCard from '#lib/components/ArticleCard.svelte';
-	import type { ArticlePromo } from '$data/articles';
+	import type { ArticlePromo } from '#data/articles.ts';
 
 	interface Props {
 		data: {

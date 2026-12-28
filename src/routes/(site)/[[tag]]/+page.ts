@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
 import type { PageLoad } from './$types';
-import type { ArticlePromo } from '$data/articles.js';
-import { get as getTag, type Tag } from '$data/tags';
+import type { ArticlePromo } from '#data/articles.ts';
+import { get as getTag, type Tag } from '#data/tags.ts';
 
 export const prerender = false;
 export const ssr = true;

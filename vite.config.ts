@@ -4,7 +4,6 @@ import adapter from '@sveltejs/adapter-vercel';
 import preprocess from 'svelte-preprocess';
 import autoprefixer from 'autoprefixer';
 import { imagetools } from 'vite-imagetools';
-import path from 'path';
 
 const supportedExtensions = ['png', 'jpg', 'jpeg'];
 
@@ -39,17 +38,8 @@ export default defineConfig(() => {
 				adapter: adapter({
 					runtime: 'nodejs26.x',
 				}),
-				alias: {
-					$img: path.resolve('src/images'),
-					$data: path.resolve('src/data'),
-				},
 			}),
 		],
-		resolve: {
-			alias: {
-				$img: path.resolve('src/images'),
-			},
-		},
 	};
 	return config;
 });

@@ -2,7 +2,7 @@
 	import Article from '#lib/components/Article.svelte';
 	import Dialog from '#lib/components/Dialog.svelte';
 	import SyntaxHighlighting from '#lib/components/SyntaxHighlighting.svelte';
-	import srcOscar from '$img/oscar-head.svg';
+	import srcOscar from '#img/oscar-head.svg';
 	import lorem from '#lib/utils/lorem-ipsum.ts';
 
 	let showSimpleDialog = $state(false);

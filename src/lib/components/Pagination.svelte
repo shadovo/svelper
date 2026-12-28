@@ -26,8 +26,7 @@
 		<!-- arrow previous -->
 		<button
 			aria-label="previous page"
-			class="button-icon arrow"
-			class:hidden={page === 0}
+			class={['button-icon arrow', { hidden: page === 0 }]}
 			onclick={() => (page = page - 1)}
 		>
 			<svg width="24" height="24" viewBox="0 0 24 24">
@@ -38,21 +37,19 @@
 			<!-- first page -->
 			<button
 				aria-label="first page"
-				class="first pagination-button"
-				class:shown={page > 2}
+				class={['first pagination-button', { shown: page > 2 }]}
 				onclick={() => (page = 0)}
 			>
 				1
 			</button>
 
 			<!-- ... -->
-			<div class:shown={page > 3} class="pagination-button pagination-more">...</div>
+			<div class={['pagination-button pagination-more', { shown: page > 3 }]}>...</div>
 
 			<!-- previous previous page -->
 			<button
 				aria-label="Go to page {page - 1}"
-				class="pagination-button"
-				class:shown={page > 1 && page < 4}
+				class={['pagination-button', { shown: page > 1 && page < 4 }]}
 				onclick={() => (page = page - 2)}
 			>
 				{page - 1}
@@ -61,8 +58,7 @@
 			<!-- previous page -->
 			<button
 				aria-label="Go to page {page}"
-				class="pagination-button"
-				class:shown={page > 0}
+				class={['pagination-button', { shown: page > 0 }]}
 				onclick={() => (page = page - 1)}
 			>
 				{page}
@@ -74,8 +70,7 @@
 			<!-- next page -->
 			<button
 				aria-label="Go to page {page + 2}"
-				class="pagination-button"
-				class:shown={page < maxPage}
+				class={['pagination-button', { shown: page < maxPage }]}
 				onclick={() => (page = page + 1)}
 			>
 				{page + 2}
@@ -84,21 +79,19 @@
 			<!-- next next page -->
 			<button
 				aria-label="Go to page {page + 3}"
-				class="pagination-button"
-				class:shown={page > maxPage - 4 && page < maxPage - 1}
+				class={['pagination-button', { shown: page > maxPage - 4 && page < maxPage - 1 }]}
 				onclick={() => (page = page + 2)}
 			>
 				{page + 3}
 			</button>
 
 			<!-- ... -->
-			<div class:shown={page < maxPage - 3} class="pagination-button pagination-more">...</div>
+			<div class={['pagination-button pagination-more', { shown: page < maxPage - 3 }]}>...</div>
 
 			<!-- last page -->
 			<button
 				aria-label="last page"
-				class="pagination-button last"
-				class:shown={page < maxPage - 2}
+				class={['pagination-button last', { shown: page < maxPage - 2 }]}
 				onclick={() => (page = maxPage)}
 			>
 				{maxPage + 1}
@@ -108,8 +101,7 @@
 		<!-- arrow next -->
 		<button
 			aria-label="next page"
-			class="button-icon arrow"
-			class:hidden={page === maxPage}
+			class={['button-icon arrow', { hidden: page === maxPage }]}
 			onclick={() => (page = page + 1)}
 		>
 			<svg width="24" height="24" viewBox="0 0 24 24">

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Article from '#lib/components/Article.svelte';
-	import cookiesHeroImage from '$img/cookies/cookies.png?w=2400;1600;1200;800;400&imagetools';
+	import cookiesHeroImage from '#img/cookies/cookies.png?w=2400;1600;1200;800;400&imagetools';
 </script>
 
 <svelte:head>

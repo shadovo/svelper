@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Image from '#lib/components/Image.svelte';
 	import { relativeTimeFromDates } from '#lib/utils/dates.ts';
-	import type { ArticlePromo } from '$data/articles';
+	import type { ArticlePromo } from '#data/articles.ts';
 	import { resolve } from '$app/paths';
 
 	interface Props {

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Article from '#lib/components/Article.svelte';
-	import landingHeroImage from '$img/landing.png?w=2064;1376;1194;796;688;398&imagetools';
+	import landingHeroImage from '#img/landing.png?w=2064;1376;1194;796;688;398&imagetools';
 	import { resolve } from '$app/paths';
 </script>
 
